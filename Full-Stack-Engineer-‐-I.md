@@ -6,6 +6,7 @@
 
 **Experience Level: 0-1 Year**
 
+Send resume contact@clearzan.com
 
 ## About Clearzan Technologies
 Clearzan Technologies is a fast-growing technology company dedicated to delivering innovative, scalable, and user-centric solutions. We empower businesses with cutting-edge software products and are looking for a passionate Full Stack Engineer to join our dynamic team.
